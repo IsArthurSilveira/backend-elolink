@@ -1,0 +1,22 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente (NUNCA enviar para o GitHub)
+.env
+.env.*
+!.env.example
+
+# Banco SQLite temporário do MVP
+*.sqlite
+*.sqlite3
+*.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Arquivos de sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/

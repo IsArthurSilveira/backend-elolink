@@ -1,0 +1,36 @@
+{
+  "name": "back-elolink",
+  "version": "1.0.0",
+  "description": "API REST do EloLink - Matchmaking Startups & Investidores",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "cmd /c \"set NODE_OPTIONS=--experimental-vm-modules&& jest --detectOpenHandles --forceExit --runInBand\""
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.3",
+    "swagger-jsdoc": "6.2.8",
+    "swagger-ui-express": "^5.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.3.2"
+  },
+  "jest": {
+    "transform": {},
+    "testEnvironment": "node",
+    "roots": [
+      "<rootDir>/teste"
+    ],
+    "testPathIgnorePatterns": [
+      "/node_modules/"
+    ]
+  }
+}
