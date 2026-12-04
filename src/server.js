@@ -15,6 +15,7 @@ import planoNegocioRoutes from './routes/planoNegocioRoutes.js';
 import avaliacaoBetaRoutes from './routes/avaliacaoBetaRoutes.js'; 
 import lgpdRoutes from './routes/lgpdRoutes.js';   
 import matchmakingRoutes from './routes/matchmakingRoutes.js';
+import postRoutes from './routes/postRoutes.js';
 
 dotenv.config();
 
@@ -48,6 +49,7 @@ app.use('/api/buscas', buscaRoutes);
 app.use('/api/eventos', eventoRoutes);                  
 app.use('/api/usuarios', usuarioRoutes);        
 app.use('/api/matchmaking', matchmakingRoutes);  
+app.use('/api/posts', postRoutes);
 app.use('/api/plano-negocio', planoNegocioRoutes); 
 app.use('/api/avaliacoes-beta', avaliacaoBetaRoutes); 
 app.use('/api/lgpd', lgpdRoutes); 

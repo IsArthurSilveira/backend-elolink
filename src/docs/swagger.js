@@ -8,6 +8,15 @@ const options = {
       version: '1.0.0',
       description: 'Documentação da API REST do EloLink (Porto Digital - PI)',
     },
+    components: {
+      securitySchemes: {
+        bearerAuth: {
+          type: 'http',
+          scheme: 'bearer',
+          bearerFormat: 'JWT',
+        },
+      },
+    },
     servers: [
       {
         url: '/',
